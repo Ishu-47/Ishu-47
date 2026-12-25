@@ -1,17 +1,20 @@
 <!-- Animated Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ishu%20Kumar%20Rajora&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20GenAI%20and%20ML%20Engineer&descAlignY=62&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ishu%20Kumar%20Rajora&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20%7C%20Full-Stack%20%7C%20Applied%20AI%20Engineer&descAlignY=62&descSize=18" width="100%" />
 </p>
 
 <!-- Animated Typing SVG -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=700&lines=Software+Developer+%7C+Competitive+Programmer;Building+Scalable+Backends+with+Java+%26+Spring+Boot;Engineering+GenAI+%26+Explainable+ML+Systems;ICPC+Chennai+Regionalist+2025+%7C+3000%2B+DSA+Problems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=false&width=720&lines=Full-Stack+%26+Applied+AI+Engineer;Building+Scalable+Backends+with+Java+%26+Spring+Boot;Fine-Tuning+NLP+Models+%26+RAG+Pipelines+in+PyTorch;2x+ICPC+Regionalist+('25%2C+'26)+%7C+3100%2B+DSA+Problems" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Social Badges -->
 <p align="center">
+  <a href="https://ishurajora.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/ishu-kumar-rajora-65074b2a9/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -27,10 +30,10 @@
 name: Ishu Kumar Rajora
 education: B.Tech in Computer Science & Engineering @ IET Lucknow (2023–2027)
 focus_areas:
-  - Backend & Distributed Systems (Java, Spring Boot, FastAPI, Redis, WebSockets)
-  - Generative AI & Applied ML (LangChain, LangGraph, RAG, Scikit-learn, SHAP)
-  - Competitive Programming (ICPC Chennai Regionalist 2025, 3000+ DSA problems)
-currently_building: Argus — Explainable Credit Card Fraud Detection System
+  - Backend & Distributed Systems (Java, Spring Boot, FastAPI, PostgreSQL, Redis, WebSockets)
+  - Applied AI & NLP (PyTorch, Transformers, RAG, Gemini API, Scikit-learn, SHAP)
+  - Competitive Programming (2x ICPC Regionalist: Chennai 2025 & Kanpur 2026 | 3100+ DSA)
+latest_project: Elysia — AI Customer Support Call Intelligence Platform
 ```
 
 ---
@@ -46,15 +49,16 @@ currently_building: Argus — Explainable Credit Card Fraud Detection System
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
 </p>
 
-### 🤖 GenAI & Machine Learning
+### 🤖 Applied AI & Machine Learning
 <p>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/LangGraph-0F172A?style=for-the-badge&logo=langchain&logoColor=38BDF8" />
-  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/SHAP-FF4B4B?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-0EA5E9?style=for-the-badge" />
 </p>
 
 ### ⚙️ Backend, Frontend & Infrastructure
@@ -68,6 +72,7 @@ currently_building: Argus — Explainable Credit Card Fraud Detection System
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/WebSockets-333333?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
 </p>
 
 ---
@@ -77,39 +82,41 @@ currently_building: Argus — Explainable Credit Card Fraud Detection System
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ AEGIS — AI Incident Investigation</h3>
-      <p><i>Python • FastAPI • LangGraph • LangChain • Gemini • React • PostgreSQL</i></p>
+      <h3>🎙️ <a href="https://github.com/Ishu-47/elysia">Elysia</a> — AI Call Intelligence Platform</h3>
+      <p><i>Python • PyTorch • DistilBERT • faster-whisper • FastAPI • PostgreSQL • React • Docker</i></p>
       <ul>
-        <li>Built an AI-powered incident investigation platform supporting log ingestion via file uploads, text input, and REST APIs.</li>
-        <li>Engineered structured/unstructured log pipelines extracting severity, timestamps, exceptions, and correlation IDs.</li>
-        <li>Implemented a LangGraph + Gemini workflow generating evidence-grounded root cause reports with cited log events and confidence scoring.</li>
+        <li>End-to-end pipeline turning call audio into speaker-attributed transcripts, per-turn intent/emotion predictions, a rule-based <b>0–100 call-risk score</b>, and policy-grounded Gemini reports with clickable citations.</li>
+        <li>Fine-tuned DistilBERT on 27 intents after removing <b>~5.6k duplicates</b> (<b>0.9956</b> synthetic Bitext test F1; lifted spoken dev F1 from <b>0.741 → 0.789</b>) and a 5-class GoEmotions model (<b>0.70</b> test F1).</li>
+        <li>JWT user isolation, async processing, Docker Compose deployment, and a passing <code>pytest</code> suite.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>🔍 Argus — Explainable Fraud Detection <sub><i>(In Progress)</i></sub></h3>
-      <p><i>Python • Scikit-learn • SMOTE • SHAP • FastAPI • React + Vite</i></p>
+      <h3>🌌 <a href="https://github.com/Ishu-47/Aurora">Aurora</a> — Full-Stack Social Platform</h3>
+      <p><i>Java • Spring Boot • React • PostgreSQL • Redis • WebSockets • Docker</i></p>
       <ul>
-        <li>End-to-end ML system trained on 284,807 transactions with severe class imbalance (0.17% fraud).</li>
-        <li>Tuned Random Forest achieving <b>89.16% Precision</b>, <b>77.89% Recall</b>, and <b>0.9237 ROC-AUC</b> with validation-tuned thresholding.</li>
-        <li>Integrated SHAP feature-level explainability for single predictions and vectorized batch CSV inference via FastAPI.</li>
+        <li>Built and deployed a social media platform (<a href="https://aurora-seven-orpin.vercel.app/">Live Demo</a>) with JWT authentication, social interactions, cloud media management, and infinite-scrolling feeds.</li>
+        <li>Implemented real-time messaging and notifications using <b>WebSocket/STOMP</b> and <b>Redis Pub/Sub</b>.</li>
+        <li>Designed DTO-based REST APIs with <b>Redis caching</b> and containerized deployment via Docker.</li>
       </ul>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌌 Aurora — Full-Stack Social Platform</h3>
-      <p><i>Java • Spring Boot • React • PostgreSQL • Redis • WebSockets • Docker</i></p>
+      <h3>🎟️ <a href="https://github.com/Ishu-47/Event-Registration">Event Registration System</a></h3>
+      <p><i>Java • Spring Boot • PostgreSQL • JWT • RBAC • REST APIs</i></p>
       <ul>
-        <li>Built and deployed a full-stack social media platform with JWT auth, real-time messaging, notifications, and cloud media management.</li>
-        <li>Engineered Redis caching, Redis Pub/Sub, infinite scrolling feeds, and WebSocket/STOMP real-time workflows.</li>
+        <li>Implemented <b>concurrency-safe session registration</b> with strict seat capacity limits and automatic reservation expiry to prevent overbooking.</li>
+        <li>Secured events, sessions, and registrations with <b>JWT</b> and server-side <b>RBAC</b> for Organizer and Check-in Staff roles.</li>
+        <li>Built session-staff assignment and <b>CSV bulk import/export</b> workflows.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>💻 CollabCode — Real-Time Coding Platform</h3>
-      <p><i>Java • Spring Boot • React • PostgreSQL • WebSockets • Docker</i></p>
+      <h3>🔍 <a href="https://github.com/Ishu-47/Argus">Argus</a> — Explainable Fraud Detection</h3>
+      <p><i>Python • Scikit-learn • SMOTE • SHAP • FastAPI • React + Vite</i></p>
       <ul>
-        <li>Real-time collaborative coding and interview platform with room management and live multi-user code synchronization.</li>
-        <li>Implemented isolated server-side code execution using Docker and low-latency WebSocket communication.</li>
+        <li>End-to-end ML system trained on <b>284,807 transactions</b> (0.17% fraud rate) comparing class-weighted/SMOTE Logistic Regression against a tuned Random Forest.</li>
+        <li>Achieved <b>89.16% Precision</b>, <b>77.89% Recall</b>, and <b>0.9237 ROC-AUC</b> using validation-tuned thresholding.</li>
+        <li>Integrated real-time <b>SHAP</b> feature-level explanations and vectorized batch CSV inference via FastAPI.</li>
       </ul>
     </td>
   </tr>
@@ -136,14 +143,13 @@ currently_building: Argus — Explainable Credit Card Fraud Detection System
 
 | Platform | Rank / Title | Peak Rating | Highlight |
 | :--- | :--- | :---: | :--- |
-| **ICPC** | Chennai Regionalist 2025 | — | Represented IET Lucknow |
+| **ICPC** | 2x Regionalist | — | Chennai 2025 & Kanpur 2026 (Representing IET Lucknow) |
 | **Codeforces** | Expert | `1683` | Global Rank **731** in Round 1091 (32k+ participants) |
-| **LeetCode** | Knight (Top 1.8%) | `2088` | Global Rank **254** in BiWeekly Contest 180 |
+| **LeetCode** | Knight (Top 1.8%) | `2088` | Global Rank **254** in Biweekly Contest 180 |
 | **CodeChef** | 4-Star | `1871` | Global Rank **111** in Starters 169 (Div. 3) |
-| **AtCoder** | 5 Kyu (Cyan) | `1140` | 3000+ DSA problems solved across platforms |
+| **AtCoder** | 5 Kyu (Cyan) | `1140` | **3100+** DSA problems solved across platforms |
 
 ---
-
 
 <!-- Animated Footer Wave -->
 <p align="center">
